@@ -11,6 +11,7 @@ The dashboard includes interactive slicers and filters to analyze employee data 
 ---
 
 ## 📑 Dashboard Pages
+(![imagealt]https://github.com/tusharsgupta7/Power-BI-HR-Analytics-Dashboard-/blob/490a0f4a9076b8e6a718fcb0404814dda0071ee4/Hr%20Analytics.png).
 
 ### 🟦 Page 1 — HR Analytics Overview
 
