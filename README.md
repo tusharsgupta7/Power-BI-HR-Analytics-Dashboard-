@@ -11,8 +11,7 @@ The dashboard includes interactive slicers and filters to analyze employee data 
 ---
 
 ## 📑 Dashboard Pages
-
- 
+![image alt](https://github.com/tusharsgupta7/Power-BI-HR-Analytics-Dashboard-/blob/main/Hr%20Analytics.png?raw=true)
 ### 🟦 Page 1 — HR Analytics Overview
 
 Provides an overall view of workforce distribution and employee attrition through key KPIs and visualizations.
